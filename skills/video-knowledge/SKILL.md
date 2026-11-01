@@ -16,7 +16,7 @@ Fetch is Wasim's GitHub repo (`WasimKhan034/fetch`) of distilled lessons from vi
 ```
 gh api repos/WasimKhan034/fetch/contents/<path> -H "Accept: application/vnd.github.raw"
 ```
-   If that fails, call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `read`) and retry once.
+   If that fails, call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `read`) and retry once. If `fetch` isn't found, use the repo's old name, `video-knowledge`.
 3. Open `notes/<video>.md` only for detail: timestamps, exact numbers, or the full walkthrough.
 
 ## 2. Answer

@@ -60,7 +60,7 @@ Read the whole transcript before writing, and write in your own words.
 In chat, give a phone-readable tight version.
 
 ## 3. Save to Fetch
-1. Get push access: call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `push`). Clone it with `--depth 1`.
+1. Get push access: call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `push`). If `fetch` isn't found, use the repo's old name, `video-knowledge`. Clone it with `--depth 1`.
 2. Write `notes/<slug>.md` once, with the full teach-back. Never retype content to move it.
 3. Merge the lessons into the matching `playbooks/<topic>.md` with **small edits**: add or adjust only the lines this video changes, and add a Sources line. Create a new playbook only for a new topic. Keep each playbook under ~700 words.
 4. Update `INDEX.md` and append a row to `metrics/ingestion.csv` (tool calls, in-page seconds, words).
