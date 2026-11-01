@@ -23,8 +23,8 @@ flowchart LR
     H -->|yes| J[Load 1 playbook, ~700 words]
     F --> J --> K[Sharper answer]
 ```
-- **Learn.** The [`learn-youtube-video`](skills/learn-youtube-video/SKILL.md) skill pulls the transcript with [one browser call](tools/extract-transcript.js). It writes a teach-back in [`notes/`](notes/), merges the lessons into a short topic playbook in [`playbooks/`](playbooks/), and records metrics.
-- **Recall.** The [`video-knowledge`](skills/video-knowledge/SKILL.md) skill sits idle until a question matches a topic. It then loads only that topic's playbook, and opens the full notes only for detail.
+- **Learn.** Send a link and say "learn this." The [`learn-youtube-video`](skills/learn-youtube-video/SKILL.md) skill pulls the transcript with [one browser call](tools/extract-transcript.js), replies with a short TL;DR, saves notes in [`notes/`](notes/) with every key idea timestamped, and adds a row to [INDEX.md](INDEX.md). It takes about 1–2 minutes.
+- **Recall.** Ask "what do I know about…?" or anything about a topic you've learned. The [`video-knowledge`](skills/video-knowledge/SKILL.md) skill checks the index and reads only the notes or playbook it needs, even in a brand-new chat.
 - **Prove it.** Two levels of [evals](evals/):
   - *Ingestion:* did the notes capture the video? A blind grader builds its own answer key first.
   - *Impact:* do answers improve? The report card compares plain Claude with Claude + Fetch, blind-judged by a different model.

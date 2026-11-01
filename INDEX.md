@@ -1,14 +1,17 @@
 # Index
 
-Claude reads this file first: pick the matching playbook, then open the notes only if more detail is needed.
+Every video Claude has learned for Wasim. Claude reads this first to find what he knows, then opens only the notes or playbook it needs.
 
-| Topic | Playbook | Videos |
-|---|---|---|
-| AI consulting, AI automation agencies, FDE, client discovery, scoping, deploying and evaluating AI for a business | [playbooks/ai-consulting-fde.md](playbooks/ai-consulting-fde.md) | Nick Saraev: AI consultant 2027 (Oct 2026) |
-| Snowflake, Cortex AI SQL, LLMs in SQL, unstructured-data analytics (calls, PDFs, chats, tickets) | [playbooks/snowflake-cortex-ai-sql.md](playbooks/snowflake-cortex-ai-sql.md) | Snowflake AI Bootcamp: Cortex AI SQL (Nov 2025) |
+## Videos
+| Learned | Video | Topic | Key takeaway | Notes |
+|---|---|---|---|---|
+| 2026-11-01 | [How I'd Make $12,373/Mo as an AI Consultant in 2027](https://www.youtube.com/watch?v=25KVZUg56_s) · Nick Saraev | AI consulting | Find the client's bottleneck with numbers (RACE) before building anything; building is only ~15% of the job. | [notes](notes/ai-consultant-2027-nick-saraev.md) |
+| 2026-11-01 | [Snowflake Cortex AI SQL: Multimodal Customer Service Data](https://www.youtube.com/watch?v=ztLylokOBjs) · Snowflake Developers | Snowflake / data | Cortex AI functions run LLM work (transcribe, classify, extract, summarize) inside plain SQL. | [notes](notes/snowflake-cortex-ai-sql-bootcamp.md) |
 
-## Videos learned
-| Date learned | Video | Notes |
-|---|---|---|
-| 2026-11-01 | [How I'd Make $12,373/Mo as an AI Consultant in 2027](https://www.youtube.com/watch?v=25KVZUg56_s) by Nick Saraev | [notes](notes/ai-consultant-2027-nick-saraev.md) |
-| 2026-11-01 | [Snowflake Cortex AI SQL: Multimodal Customer Service Data](https://www.youtube.com/watch?v=ztLylokOBjs) by Snowflake Developers | [notes](notes/snowflake-cortex-ai-sql-bootcamp.md) |
+## Playbooks
+Topics with lessons combined into one short guide.
+
+| Topic | Playbook |
+|---|---|
+| AI consulting & FDE | [playbooks/ai-consulting-fde.md](playbooks/ai-consulting-fde.md) |
+| Snowflake Cortex AI SQL | [playbooks/snowflake-cortex-ai-sql.md](playbooks/snowflake-cortex-ai-sql.md) |

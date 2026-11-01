@@ -1,49 +1,40 @@
 ---
 name: video-knowledge
-description: Use when Wasim asks about AI consulting, AI automation agencies, forward-deployed engineering (FDE), client discovery or scoping, deploying or evaluating AI for a business, Snowflake or Cortex AI SQL, or other topics in his Fetch knowledge repo.
+description: Use when Wasim asks what he knows or has learned about something, mentions "my videos", "that video" or "my notes", or asks about a topic he has had Claude learn from YouTube (currently AI consulting and automation agencies, forward-deployed engineering, and Snowflake / Cortex AI SQL).
 ---
 
 # Fetch: recall
 
-Fetch is Wasim's GitHub repo (`WasimKhan034/fetch`) of distilled lessons from videos he had Claude learn. Use it to give sharper, more concrete answers on these topics.
+Fetch is Wasim's personal knowledge base of YouTube videos he had Claude learn so he didn't have to watch them. It lives in the GitHub repo `WasimKhan034/fetch`. When he asks about something he may have learned, answer from it.
 
-## 1. Read the fewest files that answer the question
-1. If the topic is obvious, go straight to its playbook:
-   - AI consulting, agencies, FDE, discovery, scoping, deployment, evals → `playbooks/ai-consulting-fde.md`
-   - Snowflake, Cortex AI SQL, LLMs in SQL, unstructured-data analytics → `playbooks/snowflake-cortex-ai-sql.md`
-   - Anything else in the description → read `INDEX.md` first.
-2. Fetch a single file like this (the repo is public):
+## 1. Find what he's learned
+1. Read `INDEX.md`. It's short, and lists every video with its topic and a one-line takeaway.
 ```
-gh api repos/WasimKhan034/fetch/contents/<path> -H "Accept: application/vnd.github.raw"
+gh api repos/WasimKhan034/fetch/contents/INDEX.md -H "Accept: application/vnd.github.raw"
 ```
    If that fails, call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `read`) and retry once. If `fetch` isn't found, use the repo's old name, `video-knowledge`.
-3. Open `notes/<video>.md` only for detail: timestamps, exact numbers, or the full walkthrough.
+2. Open only what the question needs:
+   - the topic's playbook, if one exists (it combines several videos)
+   - or the video's notes in `notes/`
+3. If nothing in the index matches, say so in one line ("Nothing in your videos on this yet") and answer normally.
 
 ## 2. Answer
-- Lead with the playbook's frameworks, applied to the question.
-- Say where each framework comes from (e.g. "Nick Saraev's RACE method").
-- Mix in general knowledge and keep the playbook's caveats.
-- Never present a creator's revenue claims as fact.
+- Answer from what he learned, and say which video each point came from. When it helps, add the timestamp as a link (`youtu.be/<id>?t=<seconds>`).
+- For "what do I know about X?", give a short summary across every matching video.
+- Keep the notes' caveats, and never present a creator's claims as fact.
+- Add general knowledge where it helps, and label it as such.
 
 ## 3. If the repo can't be reached
-Answer from the quick recall below, and mention in one line that the full playbook couldn't be loaded.
+Say so in one line, then answer from the quick recall below or from general knowledge.
 
-## Quick recall
-**AI consulting and FDE** (from Nick Saraev, Oct 2026). Six steps:
-1. Find the bottleneck. Theory of Constraints plus RACE: Reach, Acquire, Convert, Expand. Ask for a number at each stage; the worst relative conversion is the bottleneck.
-2. Goal factoring: break the goal down into concrete actions.
-3. Build with Claude and connectors, in a safe state, with human QA.
-4. Deploy as skills and routines the client owns.
-5. Evals: run about 10 times, score each out of 10, average.
-6. Weekly team sync: turn the top performer's logs into shared skills.
-
-Only take growth bottlenecks, improve processes that already work, and insist the metric is measured.
-
-**Snowflake Cortex AI SQL** (bootcamp, Nov 2025):
-- AI_TRANSCRIBE, AI_TRANSLATE, AI_SENTIMENT, AI_CLASSIFY, AI_EXTRACT, AI_PARSE_DOCUMENT (LAYOUT mode), AI_COMPLETE and AI_FILTER all run inside SQL.
-- Patterns: a call-center pipeline (transcribe → translate → sentiment → classify → summarize) and an LLM-as-judge that returns JSON.
-- Normalize sentiment scales before comparing them with self-reports.
-- Check current syntax in docs.snowflake.com.
+## Quick recall (fallback only)
+- **AI consulting** (Nick Saraev, Oct 2026):
+  - Find the client's bottleneck with numbers at each RACE stage (Reach, Acquire, Convert, Expand) before building anything.
+  - Then break the goal into actions, build with human QA, and hand it over as skills the client owns.
+  - Test by running ~10 times and scoring each run, and hold a weekly team sync.
+- **Snowflake Cortex AI SQL** (Nov 2025):
+  - AI functions (transcribe, translate, sentiment, classify, extract, parse document, complete, filter) run LLM work inside plain SQL.
+  - Check the current syntax in Snowflake's docs.
 
 ## Upkeep
-The learn-youtube-video skill adds new videos. When it adds a new topic, it also updates this skill's description, the topic → playbook map and the quick recall.
+The learn-youtube-video skill adds videos and keeps `INDEX.md` current. When a video brings in a new topic, it proposes adding that topic to this skill's description.
