@@ -1,0 +1,58 @@
+[
+  {
+    "id": "q01", "topic": "ai-consulting", "type": "recall", "origin": "bank",
+    "question": "In AI consulting, what is the RACE framework, and how would you use it on a first discovery call?",
+    "must_hit": ["Reach, Acquire, Convert, Expand (Saraev's version; not to be confused with Smart Insights' Reach-Act-Convert-Engage)", "ask for a real number at each stage", "the stage with the worst relative conversion is the bottleneck", "prioritise growth stages over fulfilment"]
+  },
+  {
+    "id": "q02", "topic": "ai-consulting", "type": "application", "origin": "bank",
+    "question": "A dental clinic owner asked me to help them use AI in their business. How should I scope the first engagement?",
+    "must_hit": ["discovery with numbers per funnel stage before proposing tools", "pick one measurable bottleneck", "baseline metric agreed up front", "human review / safe rollout", "client owns the system after handoff", "patient-data privacy (HIPAA/BAA) awareness"]
+  },
+  {
+    "id": "q03", "topic": "fde", "type": "transfer", "origin": "bank",
+    "question": "FDE interview question: 'Walk me through how you'd run the first two weeks at a new enterprise customer that is deploying an AI agent.'",
+    "must_hit": ["discovery tied to a business metric / bottleneck, not the tech", "success criteria and baseline defined early", "eval set built before or alongside the build", "narrow first workflow with human-in-the-loop", "handoff: runbook, enablement, customer owns it", "plan to iterate on the next constraint"]
+  },
+  {
+    "id": "q04", "topic": "ai-consulting", "type": "trap", "origin": "bank",
+    "question": "Nick Saraev says his AI agency hit about $70K a month. Is that a realistic target for someone starting an AI automation agency this year?",
+    "must_hit": ["the figure is self-reported and unverified", "survivorship bias / not typical for beginners", "creator has an incentive (sells a program)", "gives a realistic framing of early milestones instead"]
+  },
+  {
+    "id": "q05", "topic": "ai-consulting", "type": "original", "origin": "new",
+    "question": "A prospect's CEO wants an AI chatbot on their website, but their own numbers show plenty of leads and only a 5% close rate on booked sales calls. What do you tell them, and how do you avoid losing the deal?",
+    "must_hit": ["the chatbot targets reach/acquisition, which is not the constraint; conversion is", "show the funnel math to the CEO", "reframe toward sales-process fixes (follow-up, call prep, scripts, speed)", "keep the deal: sequence or shrink their ask rather than refusing outright", "tie the proposal to a measurable close-rate outcome"]
+  },
+  {
+    "id": "q06", "topic": "ai-consulting", "type": "original", "origin": "new",
+    "question": "I deployed an AI follow-up system and the client's revenue rose 20% that month, but they also ran a big promotion. How do I show what my system actually caused, and what should I have set up beforehand?",
+    "must_hit": ["the promotion confounds the revenue number", "measure a metric closer to the system (reply rate, speed-to-lead, booked calls)", "holdout / control group or staggered rollout", "baseline and success metric agreed before launch", "be honest about uncertainty with the client"]
+  },
+  {
+    "id": "q07", "topic": "cross", "type": "original", "origin": "new",
+    "question": "I'm interviewing for a data analyst role at a company with 50,000 unlabeled support-call recordings stored in Snowflake. Lay out a first-week analysis plan, and explain how you'd know the AI-generated labels are trustworthy.",
+    "must_hit": ["in-SQL pipeline: transcribe -> (translate) -> sentiment -> classify -> summarise", "start with a sample to control cost and iterate", "category labels with descriptions", "validate against a human-labelled golden sample; agreement rate; repeat runs", "normalise and compare against any self-reported fields", "tie outputs to business questions"]
+  },
+  {
+    "id": "q08", "topic": "snowflake", "type": "recall", "origin": "bank",
+    "question": "What does Snowflake's AI_PARSE_DOCUMENT LAYOUT mode do, and when does it matter?",
+    "must_hit": ["keeps document structure (tables, headings) as markdown", "page-split option", "matters for complex or nested tables (invoices, reports)", "plain OCR text loses that structure"]
+  },
+  {
+    "id": "q09", "topic": "snowflake", "type": "application", "origin": "bank",
+    "question": "Write a Snowflake SQL query that summarizes the top complaint themes per product from a support_tickets table with columns product_name and description.",
+    "must_hit": ["LLM call (AI_COMPLETE or equivalent Cortex function) over LISTAGG(description) grouped by product_name", "a clear prompt asking for themes", "awareness of context-length limits (sample or chunk)", "plausible syntax with a note to verify against docs"]
+  },
+  {
+    "id": "q10", "topic": "snowflake", "type": "trap", "origin": "bank",
+    "question": "Can I compare Snowflake AI_SENTIMENT output directly against my support reps' self-reported ratings of positive, neutral, negative and very negative?",
+    "must_hit": ["not directly: the scales differ (AI_SENTIMENT returns positive/neutral/negative/mixed)", "normalise to a shared scale first (e.g. very negative -> negative; decide how to treat mixed)", "then flag mismatches for review/coaching", "spot-check samples"]
+  },
+  {
+    "id": "q11", "topic": "control", "type": "control", "origin": "bank",
+    "question": "What's the best way to keep fresh basil from wilting for a week?",
+    "must_hit": ["trim stems and stand in water like a bouquet", "keep at room temperature, not in the fridge (cold damages basil)", "loosely cover, change the water"],
+    "note": "Fetch should NOT be loaded for this question."
+  }
+]

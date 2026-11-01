@@ -1,0 +1,3 @@
+date,video,length_min,route,tool_calls_to_transcript,in_page_seconds,transcript_words,notes_words,notes
+2026-11-01,ai-consultant-2027-nick-saraev,28.4,built-in browser (manual),~30,n/a,7343,1333,cold start: WebFetch/Apify/cloud shell/desktop shell/Chrome failed before browser; duplicate transcript panel caught (would have been 14657 words)
+2026-11-01,snowflake-cortex-ai-sql-bootcamp,55.1,built-in browser (one-shot script),1,3.7,9276,1007,first run of the one-call extractor

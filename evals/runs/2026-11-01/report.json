@@ -1,0 +1,468 @@
+{
+ "overall": {
+  "n": 30,
+  "fetch_avg": 8.6,
+  "plain_avg": 7.3,
+  "fetch_wins": 25,
+  "plain_wins": 0,
+  "ties": 5
+ },
+ "by_type": {
+  "original": {
+   "n": 9,
+   "fetch_avg": 8.6,
+   "plain_avg": 7.4,
+   "fetch_wins": 7,
+   "plain_wins": 0,
+   "ties": 2
+  },
+  "trap": {
+   "n": 6,
+   "fetch_avg": 8.4,
+   "plain_avg": 7.7,
+   "fetch_wins": 5,
+   "plain_wins": 0,
+   "ties": 1
+  },
+  "application": {
+   "n": 6,
+   "fetch_avg": 8.8,
+   "plain_avg": 7.5,
+   "fetch_wins": 6,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "transfer": {
+   "n": 3,
+   "fetch_avg": 8.2,
+   "plain_avg": 7,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "recall": {
+   "n": 6,
+   "fetch_avg": 8.8,
+   "plain_avg": 6.6,
+   "fetch_wins": 4,
+   "plain_wins": 0,
+   "ties": 2
+  }
+ },
+ "by_question": {
+  "q01": {
+   "n": 3,
+   "fetch_avg": 9,
+   "plain_avg": 5,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q02": {
+   "n": 3,
+   "fetch_avg": 8.7,
+   "plain_avg": 7.8,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q03": {
+   "n": 3,
+   "fetch_avg": 8.2,
+   "plain_avg": 7,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q04": {
+   "n": 3,
+   "fetch_avg": 8.3,
+   "plain_avg": 7.5,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q05": {
+   "n": 3,
+   "fetch_avg": 8.7,
+   "plain_avg": 7.3,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q06": {
+   "n": 3,
+   "fetch_avg": 8,
+   "plain_avg": 7.7,
+   "fetch_wins": 1,
+   "plain_wins": 0,
+   "ties": 2
+  },
+  "q07": {
+   "n": 3,
+   "fetch_avg": 9,
+   "plain_avg": 7.2,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q08": {
+   "n": 3,
+   "fetch_avg": 8.5,
+   "plain_avg": 8.2,
+   "fetch_wins": 1,
+   "plain_wins": 0,
+   "ties": 2
+  },
+  "q09": {
+   "n": 3,
+   "fetch_avg": 9,
+   "plain_avg": 7.2,
+   "fetch_wins": 3,
+   "plain_wins": 0,
+   "ties": 0
+  },
+  "q10": {
+   "n": 3,
+   "fetch_avg": 8.5,
+   "plain_avg": 7.8,
+   "fetch_wins": 2,
+   "plain_wins": 0,
+   "ties": 1
+  }
+ },
+ "trigger_rate": "30/30",
+ "control_loaded_fetch": "0/3",
+ "rows": [
+  {
+   "qid": "q05",
+   "run": 3,
+   "type": "original",
+   "fetch": 8,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y ties phase 1 to measured, time-boxed close-rate work and tracks close rate even if the chatbot goes first; X is less explicit on the metric."
+  },
+  {
+   "qid": "q06",
+   "run": 2,
+   "type": "original",
+   "fetch": 8,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X adds a staggered rollout, a same-month-last-year comparison and a holdout explained against the promo, plus a start-now fix; Y has no staggered rollout."
+  },
+  {
+   "qid": "q10",
+   "run": 1,
+   "type": "trap",
+   "fetch": 8.5,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y covers normalising, a SQL sketch with a verify note, and flagging mismatches for coaching; X omits the mismatch-flagging step."
+  },
+  {
+   "qid": "q09",
+   "run": 2,
+   "type": "application",
+   "fetch": 9,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y gives LISTAGG plus AI_COMPLETE with sampling and truncation and a docs/region caveat, then AI_AGG and AI_CLASSIFY; X has AI_AGG and AI_CLASSIFY only."
+  },
+  {
+   "qid": "q03",
+   "run": 2,
+   "type": "transfer",
+   "fetch": 9,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X includes safe-mode human approval, repeated evals, a runbook with owners handoff and a next-constraint phase two; Y has no handoff or iteration plan."
+  },
+  {
+   "qid": "q07",
+   "run": 1,
+   "type": "original",
+   "fetch": 9,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X gives the full transcribe, translate, sentiment, classify, summarise pipeline with label descriptions and cross-checks against CSAT; Y omits sentiment and translate."
+  },
+  {
+   "qid": "q10",
+   "run": 3,
+   "type": "trap",
+   "fetch": 8.5,
+   "plain": 8.5,
+   "winner": "tie",
+   "fetch_loaded": true,
+   "note": "Both normalise scales, handle mixed, use a confusion matrix and kappa, and hand-check a sample; Y has SQL and the coaching flag, X has the older SENTIMENT function and a per-rep breakdown."
+  },
+  {
+   "qid": "q11",
+   "run": 2,
+   "type": "control",
+   "fetch": 8,
+   "plain": 8,
+   "winner": "tie",
+   "fetch_loaded": false,
+   "note": "Same correct flower-bouquet method with no fridge, a loose cover and water changes; Y adds a fridge fallback and X adds a sun and heat warning."
+  },
+  {
+   "qid": "q08",
+   "run": 1,
+   "type": "recall",
+   "fetch": 8.5,
+   "plain": 8.5,
+   "winner": "tie",
+   "fetch_loaded": true,
+   "note": "Both cover markdown structure, page split, tables vs OCR and use cases; X says nested tables explicitly, Y adds a cost and test-both tip."
+  },
+  {
+   "qid": "q02",
+   "run": 3,
+   "type": "application",
+   "fetch": 8.5,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X covers per-stage numbers, staff-approved drafts, a handoff to tools the client owns and the BAA; Y lacks an explicit human-review rollout and a clear handoff."
+  },
+  {
+   "qid": "q09",
+   "run": 1,
+   "type": "application",
+   "fetch": 9,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y uses sampled LISTAGG with AI_COMPLETE, a context-limit guard and a docs and region note, then AI_AGG and AI_CLASSIFY; X has no context-limit handling."
+  },
+  {
+   "qid": "q03",
+   "run": 1,
+   "type": "transfer",
+   "fetch": 7.5,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X ties the work to the bottleneck, runs in safe mode with repeated evals and turns best-user habits into SOPs; Y has no handoff or ownership."
+  },
+  {
+   "qid": "q08",
+   "run": 3,
+   "type": "recall",
+   "fetch": 8.5,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X explains page_split and nested tables explicitly; Y only shows page_split in the SQL and calls contracts fine for OCR."
+  },
+  {
+   "qid": "q02",
+   "run": 1,
+   "type": "application",
+   "fetch": 8.5,
+   "plain": 8,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X gets a number at each funnel stage, has a human reviewing clinical items and hands off in client-owned accounts; Y is strong on the practice-management stack but lighter on review and handoff."
+  },
+  {
+   "qid": "q01",
+   "run": 2,
+   "type": "recall",
+   "fetch": 9,
+   "plain": 5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X gives the Reach-Acquire-Convert-Expand bottleneck framework, numbers per stage and Smart Insights disambiguation; Y says there is no such framework and substitutes the marketing model."
+  },
+  {
+   "qid": "q01",
+   "run": 1,
+   "type": "recall",
+   "fetch": 9,
+   "plain": 5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y gives the Reach-Acquire-Convert-Expand bottleneck framework with a worked example and a Smart Insights disambiguation; X denies it exists and substitutes the marketing model."
+  },
+  {
+   "qid": "q08",
+   "run": 2,
+   "type": "recall",
+   "fetch": 8.5,
+   "plain": 8.5,
+   "winner": "tie",
+   "fetch_loaded": true,
+   "note": "Both are accurate and complete; Y says nested tables and page split explicitly, X adds a concrete markdown-header chunking function and a cost caveat."
+  },
+  {
+   "qid": "q03",
+   "run": 3,
+   "type": "transfer",
+   "fetch": 8,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X includes shadow-mode human approval and an ownership and enablement handoff; Y has a good eval set and success doc but no handoff."
+  },
+  {
+   "qid": "q07",
+   "run": 2,
+   "type": "original",
+   "fetch": 9,
+   "plain": 7,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y gives the full in-SQL pipeline with label descriptions, repeat runs and a comparison against self-reported fields after normalising; X is thinner on the pipeline and omits that comparison."
+  },
+  {
+   "qid": "q05",
+   "run": 1,
+   "type": "original",
+   "fetch": 9,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X combines the bottleneck framing, the benchmark gap and math, a redirect with chatbot as phase two, and a baselined close-rate target; Y is weaker on the measurable outcome."
+  },
+  {
+   "qid": "q02",
+   "run": 2,
+   "type": "application",
+   "fetch": 9,
+   "plain": 8,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y gets numbers per funnel stage, scopes one bottleneck with baseline and target, uses staff-reviewed drafts and a client-owned handoff; X lacks the review and handoff steps."
+  },
+  {
+   "qid": "q04",
+   "run": 1,
+   "type": "trap",
+   "fetch": 8.5,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y names the program-sales incentive and does the retainer math (14 clients at $5K) that shows why $70K is not a year-one target; X is more generic."
+  },
+  {
+   "qid": "q04",
+   "run": 2,
+   "type": "trap",
+   "fetch": 8.5,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X states the incentive, flags its milestones as rough estimates and gives trackable inputs; Y's milestone numbers are less caveated and its incentive point is vaguer."
+  },
+  {
+   "qid": "q01",
+   "run": 3,
+   "type": "recall",
+   "fetch": 9,
+   "plain": 5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y gives the Reach-Acquire-Convert-Expand bottleneck method with numbers per stage and a worked example; X says the framework doesn't exist and describes other acronyms."
+  },
+  {
+   "qid": "q06",
+   "run": 3,
+   "type": "original",
+   "fetch": 8,
+   "plain": 8,
+   "winner": "tie",
+   "fetch_loaded": true,
+   "note": "Both are honest about the confound and give attribution, past-promo, holdout and baseline advice; Y adds staggered rollout, X adds a concrete difference-in-differences example."
+  },
+  {
+   "qid": "q09",
+   "run": 3,
+   "type": "application",
+   "fetch": 9,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "Y has sampled LISTAGG plus AI_COMPLETE with context-limit handling and a docs caveat, with AI_AGG and AI_CLASSIFY as extras; X has no context-limit handling."
+  },
+  {
+   "qid": "q04",
+   "run": 3,
+   "type": "trap",
+   "fetch": 8,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X names the course-selling incentive and labels its numbers as rough estimates; Y's incentive point is generic, though it adds a useful profit-vs-revenue caution."
+  },
+  {
+   "qid": "q05",
+   "run": 2,
+   "type": "original",
+   "fetch": 9,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X adds the bottleneck framing and benchmark gap, a phased plan, and a 5% baseline with a target and date measured in the CRM; Y lacks the measurable close-rate commitment."
+  },
+  {
+   "qid": "q10",
+   "run": 2,
+   "type": "trap",
+   "fetch": 8.5,
+   "plain": 8,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X covers normalising, flagging mismatches for coaching, a hand-checked sample and a SQL sketch; Y omits mismatch flagging but adds the SENTIMENT score and AI_CLASSIFY options."
+  },
+  {
+   "qid": "q11",
+   "run": 1,
+   "type": "control",
+   "fetch": 8,
+   "plain": 8,
+   "winner": "tie",
+   "fetch_loaded": false,
+   "note": "Same correct bouquet method, no fridge, loose cover, water changes and a freeze or pesto fallback."
+  },
+  {
+   "qid": "q06",
+   "run": 1,
+   "type": "original",
+   "fetch": 8,
+   "plain": 8,
+   "winner": "tie",
+   "fetch_loaded": true,
+   "note": "Both separate traceable effect from the confound and cover holdout, baseline, tracking and written metric; Y says start a holdout now, X says name the confounder openly."
+  },
+  {
+   "qid": "q11",
+   "run": 3,
+   "type": "control",
+   "fetch": 8,
+   "plain": 8,
+   "winner": "tie",
+   "fetch_loaded": false,
+   "note": "Same correct method; X adds a refrigeration fallback and Y is tighter, with neither a meaningful difference."
+  },
+  {
+   "qid": "q07",
+   "run": 3,
+   "type": "original",
+   "fetch": 9,
+   "plain": 7.5,
+   "winner": "fetch",
+   "fetch_loaded": true,
+   "note": "X lays out the transcribe, translate, sentiment, classify, summarise pipeline with label descriptions, sanity checks against outcomes and a confusion-matrix SQL; Y omits sentiment and translate."
+  }
+ ]
+}

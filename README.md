@@ -1,16 +1,66 @@
-# video-knowledge
+# Fetch 🐕
 
-This is Wasim's knowledge base from YouTube videos that Claude has "learned". Claude reads it in later chats so its answers draw on these lessons, and nothing is stored on Wasim's computer.
+**A self-training knowledge layer for AI agents.** Send it a YouTube video, and Fetch turns it into eval-checked playbooks that Claude loads on its own whenever a later question needs them. Agents don't learn between chats; Fetch gives them a notebook they read before answering.
 
-## How it's organized
-- `INDEX.md` maps topics to playbooks and lists every video learned. Start here.
-- `playbooks/` holds short, distilled guidance per topic. This is what Claude reads to answer questions.
-- `notes/` holds the full teach-back for each video: walkthrough with timestamps, numbers, action items, caveats and a quiz.
-- `tools/extract-transcript.js` is the one-call browser script that pulls a video's transcript.
-- `evals/` holds blind-grader results that check whether the notes captured the right points.
+| Report card #1 | Plain Claude | Claude + Fetch |
+|---|---|---|
+| Answer quality (blind-judged, /10) | 7.3 | **8.6** |
+| Head-to-head (30 pairs) | 0 wins | **25 wins, 5 ties** |
+| Loads when relevant / stays off when not | n/a | **30/30 / 3/3** |
 
-## How Claude uses it
-- **Learning a video** (the `learn-youtube-video` skill): pull the transcript in the browser, write the notes, merge the lessons into the matching playbook, update the index, and commit here.
-- **Answering later** (the `video-knowledge` skill): when a question matches a topic in the index, read that playbook first, and the notes only if more detail is needed.
+Full results, methodology and limits: [evals/report-cards/2026-11-01.md](evals/report-cards/2026-11-01.md).
 
-The notes are Claude's own summaries. Raw transcripts are not stored here.
+## How it works
+```mermaid
+flowchart LR
+    A[YouTube link] -->|one in-page browser call, ~4 s| B[Transcript]
+    B --> C[Teach-back notes]
+    C -->|blind grader| D{Ingestion eval}
+    C -->|small edits| E[Topic playbook]
+    E --> F[(GitHub: Fetch)]
+    G[Later question] --> H{Matches a topic?}
+    H -->|no, ~50 words of overhead| I[Normal answer]
+    H -->|yes| J[Load 1 playbook, ~700 words]
+    F --> J --> K[Sharper answer]
+```
+- **Learn.** The [`learn-youtube-video`](skills/learn-youtube-video/SKILL.md) skill pulls the transcript with [one browser call](tools/extract-transcript.js). It writes a teach-back in [`notes/`](notes/), merges the lessons into a short topic playbook in [`playbooks/`](playbooks/), and records metrics.
+- **Recall.** The [`video-knowledge`](skills/video-knowledge/SKILL.md) skill sits idle until a question matches a topic. It then loads only that topic's playbook, and opens the full notes only for detail.
+- **Prove it.** Two levels of [evals](evals/):
+  - *Ingestion:* did the notes capture the video? A blind grader builds its own answer key first.
+  - *Impact:* do answers improve? The report card compares plain Claude with Claude + Fetch, blind-judged by a different model.
+
+## Design choices
+- **Distil, don't retrieve.** Raw transcripts are discarded. Playbooks keep the reusable judgment: frameworks, caveats and traps. Chunk search over transcripts wouldn't surface that.
+- **Progressive disclosure.** This follows the open [Agent Skills](https://agentskills.io) format: always-visible one-line descriptions, a playbook loaded on demand, and notes only when needed. Off-topic questions cost almost nothing.
+- **Git as memory.** Everything is versioned and diffable. If a new video makes answers worse, it gets reverted. Nothing is stored on the user's machine.
+- **Honest numbers.** Every eval's raw data is in [`evals/runs/`](evals/runs/), and `score.py` reproduces the report card from it.
+
+## What's in the knowledge base
+See [INDEX.md](INDEX.md). It currently covers AI consulting and FDE (Nick Saraev) and Snowflake Cortex AI SQL.
+
+## Repo map
+| Path | What |
+|---|---|
+| `skills/` | The two agent skills (SKILL.md format) |
+| `tools/extract-transcript.js` | One-call YouTube transcript extractor |
+| `playbooks/` | Distilled guidance per topic. Agents read these. |
+| `notes/` | Full teach-back per video |
+| `evals/` | Question bank, harness (blind/score), judge rubric, report cards, raw runs |
+| `metrics/ingestion.csv` | Per-video cost and latency |
+| `docs/case-study.md` | Design, failures and fixes |
+
+## Results so far
+- **Ingestion:** 23/23 must-know points and 19/19 stated facts captured across 2 videos ([eval](evals/2026-11-01-first-run.md)).
+- **Impact:** answers rose from 7.3 to 8.6/10, with 25 head-to-head wins, 5 ties and 0 losses ([report card](evals/report-cards/2026-11-01.md)).
+- **Latency:** getting a transcript dropped from ~30 tool calls to 1 call (3.7 s), shown in [metrics](metrics/ingestion.csv).
+- **Cost of recall:** about +3.1k tokens per covered question in report card #1. The current skill skips the index and the notes to cut this.
+
+## Roadmap
+- [ ] **Correction loop:** "that's wrong" gets written into the playbook.
+- [ ] **Contradiction and staleness flags** when videos disagree or age.
+- [ ] **Weekly quiz** for the human, built from each note's "Check yourself" questions.
+- [ ] **More sources:** articles, PDFs and podcasts.
+- [ ] **An MCP server** so any agent can search Fetch.
+- [ ] **Human-written questions** in the report card, plus a strict length cap.
+
+See [docs/case-study.md](docs/case-study.md) for what broke while building this and how it was fixed.

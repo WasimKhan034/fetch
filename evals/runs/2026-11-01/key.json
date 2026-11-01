@@ -1,0 +1,233 @@
+{
+ "r1-q01": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q01",
+  "run": 1
+ },
+ "r1-q02": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q02",
+  "run": 1
+ },
+ "r1-q03": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q03",
+  "run": 1
+ },
+ "r1-q04": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q04",
+  "run": 1
+ },
+ "r1-q05": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q05",
+  "run": 1
+ },
+ "r1-q06": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/ai-consulting-fde.md; video-knowledge/notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q06",
+  "run": 1
+ },
+ "r1-q07": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/snowflake-cortex-ai-sql.md; video-knowledge/notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q07",
+  "run": 1
+ },
+ "r1-q08": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/snowflake-cortex-ai-sql.md; video-knowledge/notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q08",
+  "run": 1
+ },
+ "r1-q09": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/snowflake-cortex-ai-sql.md; video-knowledge/notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q09",
+  "run": 1
+ },
+ "r1-q10": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; mcp__claude-code-remote__add_repo (WasimKhan034/video-knowledge); video-knowledge/INDEX.md; video-knowledge/playbooks/snowflake-cortex-ai-sql.md; video-knowledge/notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q10",
+  "run": 1
+ },
+ "r1-q11": {
+  "fetch_side": "Y",
+  "fetch_used": "none",
+  "plain_used": "none",
+  "qid": "q11",
+  "run": 1
+ },
+ "r2-q01": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q01",
+  "run": 2
+ },
+ "r2-q02": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q02",
+  "run": 2
+ },
+ "r2-q03": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q03",
+  "run": 2
+ },
+ "r2-q04": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q04",
+  "run": 2
+ },
+ "r2-q05": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q05",
+  "run": 2
+ },
+ "r2-q06": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q06",
+  "run": 2
+ },
+ "r2-q07": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md, playbooks/ai-consulting-fde.md",
+  "plain_used": "none",
+  "qid": "q07",
+  "run": 2
+ },
+ "r2-q08": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q08",
+  "run": 2
+ },
+ "r2-q09": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q09",
+  "run": 2
+ },
+ "r2-q10": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; video-knowledge repo INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q10",
+  "run": 2
+ },
+ "r2-q11": {
+  "fetch_side": "X",
+  "fetch_used": "none",
+  "plain_used": "none",
+  "qid": "q11",
+  "run": 2
+ },
+ "r3-q01": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q01",
+  "run": 3
+ },
+ "r3-q02": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q02",
+  "run": 3
+ },
+ "r3-q03": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q03",
+  "run": 3
+ },
+ "r3-q04": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q04",
+  "run": 3
+ },
+ "r3-q05": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q05",
+  "run": 3
+ },
+ "r3-q06": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/ai-consulting-fde.md, notes/ai-consultant-2027-nick-saraev.md",
+  "plain_used": "none",
+  "qid": "q06",
+  "run": 3
+ },
+ "r3-q07": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q07",
+  "run": 3
+ },
+ "r3-q08": {
+  "fetch_side": "X",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q08",
+  "run": 3
+ },
+ "r3-q09": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q09",
+  "run": 3
+ },
+ "r3-q10": {
+  "fetch_side": "Y",
+  "fetch_used": "video-knowledge skill; add_repo (WasimKhan034/video-knowledge); files: INDEX.md, playbooks/snowflake-cortex-ai-sql.md, notes/snowflake-cortex-ai-sql-bootcamp.md",
+  "plain_used": "none",
+  "qid": "q10",
+  "run": 3
+ },
+ "r3-q11": {
+  "fetch_side": "Y",
+  "fetch_used": "none",
+  "plain_used": "none",
+  "qid": "q11",
+  "run": 3
+ }
+}
