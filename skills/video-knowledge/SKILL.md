@@ -8,11 +8,11 @@ description: Use when Wasim asks what he knows or has learned about something, m
 Fetch is Wasim's personal knowledge base of YouTube videos he had Claude learn so he didn't have to watch them. It lives in the GitHub repo `WasimKhan034/fetch`. When he asks about something he may have learned, answer from it.
 
 ## 1. Find what he's learned
-1. Read `INDEX.md`. It's short, and lists every video with its topic and a one-line takeaway.
+1. Read `INDEX.md`. It's short, and lists every video with its topic and a one-line takeaway. The repo is public, so one request reads it with no setup:
 ```
-gh api repos/WasimKhan034/fetch/contents/INDEX.md -H "Accept: application/vnd.github.raw"
+curl -s https://raw.githubusercontent.com/WasimKhan034/fetch/main/INDEX.md
 ```
-   If that fails, call `mcp__claude-code-remote__add_repo` (owner `WasimKhan034`, repo `fetch`, access `read`) and retry once. If `fetch` isn't found, use the repo's old name, `video-knowledge`.
+   Read other files the same way, by swapping in their path. If curl fails, clone instead: `git clone --depth 1 https://github.com/WasimKhan034/fetch`.
 2. Open only what the question needs:
    - the topic's playbook, if one exists (it combines several videos)
    - or the video's notes in `notes/`
